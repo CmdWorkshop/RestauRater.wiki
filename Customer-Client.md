@@ -1,6 +1,6 @@
 The features of the Customer Client:
 
-Retrieve menu
+[View Menu](https://github.com/CmdWorkshop/RestauRater/wiki/Customer-Menu-Feature)
 
 View order trends
 

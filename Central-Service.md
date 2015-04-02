@@ -1,11 +1,11 @@
 The features of the central service:
 
-Pushes messages to clients
+* Pushes messages to clients
 
-Tracks open orders
+* Tracks open orders
 
-Archives old orders
+* Archives old orders
 
-Retrieves menu items
+* Retrieves menu items
 
-Trend analysis
+* Trend analysis

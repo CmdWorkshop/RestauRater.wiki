@@ -1,0 +1,48 @@
+Feature: Customer menu display
+
+In order to select a dish
+
+As a customer
+
+I want to be able to view the menu
+
+
+
+
+Given existing menu items
+
+When I select 'Menu'
+
+Then I see those menu items
+
+
+
+Given I am looking at the menu
+
+When I select 'Starters'
+
+Then I see the menu items that are categorised as starters
+
+
+
+Given I am looking at the menu
+
+When I select 'Mains'
+
+Then I see the menu items that are categorised as mains
+
+
+
+Given I am looking at the menu
+
+When I select 'Desserts'
+
+Then I see the menu items that are categorised as desserts
+
+
+
+Given I am looking at the menu
+
+When I select 'Drinks'
+
+Then I seee the menu items that are categorised as drinks 

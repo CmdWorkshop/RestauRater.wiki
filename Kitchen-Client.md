@@ -1,13 +1,13 @@
 The features of the kitchen client:
 
-Menu design
+* Menu design
 
-Real time menu updates
+* Real time menu updates
 
-Order acceptance
+* Order acceptance
 
-View order trends
+* View order trends
 
-Status updates
+* Status updates
 
-View dish feedback
+* View dish feedback

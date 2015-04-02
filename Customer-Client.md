@@ -1,13 +1,13 @@
 The features of the Customer Client:
 
-[View Menu](https://github.com/CmdWorkshop/RestauRater/wiki/Customer-Menu-Feature)
+* [View Menu](https://github.com/CmdWorkshop/RestauRater/wiki/Customer-Menu-Feature)
 
-View order trends
+* View order trends
 
-Place orders
+* Place orders
 
-View order status
+* View order status
 
-Send dish feedback
+* Send dish feedback
 
-Pay
+* Pay
